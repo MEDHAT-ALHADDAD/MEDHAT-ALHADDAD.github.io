@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Medhat Alhaddad, Senior Data Engineer</title>
+<meta name="description" content="Senior Data Engineer in Riyadh building and running data platforms on Cloudera, Spark, Airflow, Informatica and Denodo.">
+<link rel="canonical" href="https://medhat-alhaddad.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Medhat Alhaddad, Senior Data Engineer">
+<meta property="og:description" content="Data platforms and pipelines for banking and government.">
+<meta property="og:url" content="https://medhat-alhaddad.github.io/">
+<meta property="og:image" content="https://medhat-alhaddad.github.io/images/medhat.jpg">
+<meta name="theme-color" content="#dfeaf2">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <div class="bar"><strong>Medhat Alhaddad</strong>
+      <nav aria-label="Main"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+    </div>
+    <div class="hero">
+      <h1>I get the data ready before the business wakes up.</h1>
+      <p>I’m a Senior Data Engineer in Riyadh. I design warehouses, build the pipelines that fill them, and keep them running for banking and government clients.</p>
+      <div class="actions"><a class="btn" href="mailto:medhat.alhaddad@gmail.com">Email me</a><a href="https://www.linkedin.com/in/medhat-alhaddad/">LinkedIn</a><a href="https://github.com/MEDHAT-ALHADDAD">GitHub</a></div>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="day" aria-labelledby="day-h">
+  <div class="wrap">
+    <h2 id="day-h">Ten hours earlier, in two changes</h2>
+    <p>At a Saudi bank, the daily pipelines finished at 4 PM, too late for same-day reports. This is when they finished after each fix.</p>
+    <ol class="runs">
+      <li><p><span>Where it started</span><b>4 PM</b></p><div class="track"><i style="width:66.67%"></i></div></li>
+      <li><p><span>Tuned Airflow concurrency and Spark on YARN</span><b>12 PM</b></p><div class="track"><i style="width:50%"></i></div></li>
+      <li class="now"><p><span>Triggered DAGs when source data landed</span><b>6 AM</b></p><div class="track"><i style="width:25%"></i></div></li>
+    </ol>
+    <div class="hours" aria-hidden="true"><span>Midnight</span><span>6 AM</span><span>Noon</span><span>6 PM</span><span>Midnight</span></div>
+  </div>
+</section>
+
+<section class="s" id="incidents">
+  <div class="wrap">
+    <h2>Things that broke, and what I did</h2>
+    <p>Production teaches more than any course. Open one to see how it was fixed.</p>
+    <div class="inc">
+      <details open><summary>A production warehouse was deleted</summary><p>I ranked tables by what depended on them, then coordinated the disaster-recovery restore, Spark reprocessing and backfills. Critical tables were back within 24 hours, and reports went out the same day.</p></details>
+      <details><summary>Queries that never returned</summary><p>The cause was thousands of small files in Hive. Repartitioning the tables brought the queries back, and Spark tuning with compression cut storage from 3.2 TB to 1.1 TB.</p></details>
+      <details><summary>Replication stuck at 70%</summary><p>One large job kept failing between the main and recovery clusters. I split it into a sync per schema, and coverage reached 100%.</p></details>
+      <details><summary>Four weeks as the only engineer on call</summary><p>With the whole team away, I ran every Airflow, Spark and Informatica pipeline and resolved two major incidents without downtime.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="jobs">
+      <article class="job"><div class="when">Dec 2023 to present<br>Riyadh</div><div><h3>Data Engineer, Ejada Systems</h3>
+        <ul>
+          <li>Government: dimensional warehouses on Cloudera, loaded with Informatica and Spark and served through Denodo.</li>
+          <li>Banking: a medallion lakehouse fed by core banking and card systems, plus migration from legacy ETL.</li>
+          <li>Platform: a 25-node Cloudera cluster taken from bare metal to production, secured with Kerberos, Ranger and TLS.</li>
+          <li>Upgraded three clusters with zero downtime, and mentored three developers.</li>
+        </ul></div></article>
+      <article class="job"><div class="when">Sep 2023 to Dec 2023<br>Cairo</div><div><h3>Research and Teaching Assistant, MSA University</h3>
+        <ul><li>Taught programming, data structures and algorithms to 60 students.</li></ul></div></article>
+      <article class="job"><div class="when">Aug 2021 to Sep 2023<br>Remote</div><div><h3>Software Engineer, ShakaCode</h3>
+        <ul>
+          <li>Moved point-of-sale integrations for Popmenu from 10-minute polling to real-time webhooks, with one schema across Stripe, Square and NCR.</li>
+          <li>Built pipelines collecting more than 100,000 rental listings a day for HiChee.</li>
+          <li>Built a Chrome extension used by thousands of people and cut its load time from 90 seconds to 2.</li>
+        </ul></div></article>
+      <article class="job"><div class="when">Jun 2020 to Apr 2021<br>Remote</div><div><h3>Junior Software Engineer, Femesty</h3>
+        <ul><li>Built an e-commerce mobile app and its backend with React Native, Symfony and AWS, and released it on both app stores.</li></ul></div></article>
+      <article class="job"><div class="when">2016 to 2021<br>Cairo</div><div><h3>BE, Computer and Software Engineering, Ain Shams University</h3>
+        <ul><li>Graduation research published at IEEE SPIN 2021.</li></ul></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="work">
+      <article><h3><a href="https://github.com/MEDHAT-ALHADDAD/Sentment_analysis_protoype">Social media sentiment pipeline</a></h3><p>A Python prototype that takes Arabic and English posts from raw to cleaned to training-ready, and simulates live scoring.</p></article>
+      <article><h3><a href="https://github.com/MEDHAT-ALHADDAD/Super-Store-Retail-Exploratory-Data-Analysis-and-Dashboarding">Superstore star schema</a></h3><p>A flat retail dataset remodeled into facts and dimensions, with a Power BI report showing that discounts above 30% lose money.</p></article>
+      <article><h3><a href="https://github.com/MEDHAT-ALHADDAD/Pizza_Runner">Pizza Runner</a></h3><p>A SQL case study: cleaning messy order data, then answering questions about delivery operations.</p></article>
+      <article><h3><a href="https://github.com/MEDHAT-ALHADDAD/Data-Projects-Catalogue">Data projects catalogue</a></h3><p>An index of my other SQL, Python, R and Power BI work.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <dl>
+      <dt>Every day</dt><dd>Cloudera CDP, Hive, Impala, PySpark, Airflow, Informatica, SQL, Python</dd>
+      <dt>Regularly</dt><dd>Denodo data virtualization, dimensional modeling, medallion architecture</dd>
+      <dt>Platform</dt><dd>Kerberos, Ranger, Atlas, TLS, Linux, Docker, CI/CD</dd>
+      <dt>On projects</dt><dd>Kafka, Flink, Databricks, AWS, Google Cloud</dd>
+      <dt>Earlier career</dt><dd>Ruby on Rails, JavaScript, React, React Native, GraphQL</dd>
+      <dt>Certificates</dt><dd>Data Analyst Associate (DataCamp), Data Analyst in Power BI (DataCamp), Cloud Developer Nanodegree (Udacity)</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="s" id="about">
+  <div class="wrap about">
+    <div><h2>About</h2>
+      <p>I started in full-stack and mobile development, then moved to data and ended up on big data platforms and banking systems. I still care about clean code and good abstractions, now at a larger scale.</p>
+      <p>Away from work I play strategy games like Age of Empires.</p></div>
+    <img src="images/medhat.jpg" width="450" height="450" alt="Medhat by the sea with the sun low behind him" loading="lazy">
+  </div>
+</section>
+</main>
+<footer id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <a class="mail" href="mailto:medhat.alhaddad@gmail.com">medhat.alhaddad@gmail.com</a>
+  <ul><li><a href="https://www.linkedin.com/in/medhat-alhaddad/">LinkedIn</a></li><li><a href="https://github.com/MEDHAT-ALHADDAD">GitHub</a></li><li><a href="https://dev.to/medhatalhaddad/">DEV</a></li><li><a href="https://stackoverflow.com/users/10482087/medhat-alhaddad">Stack Overflow</a></li></ul>
+</div></footer>
+</body>
+</html>
